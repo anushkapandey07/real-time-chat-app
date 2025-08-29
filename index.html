@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Real-Time Chat</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9f9f9; }
+    #chat { list-style: none; padding: 0; }
+    #chat li { padding: 8px; background: #ddd; margin: 5px 0; border-radius: 5px; }
+    #msg { padding: 10px; width: 80%; }
+    button { padding: 10px; }
+  </style>
+</head>
+<body>
+  <h2>Real-Time Chat App</h2>
+  <ul id="chat"></ul>
+  <input id="msg" autocomplete="off" placeholder="Type a message..." />
+  <button onclick="sendMessage()">Send</button>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
